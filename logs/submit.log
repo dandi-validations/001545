@@ -1,0 +1,302 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-19T13:01:39+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-19T13:01:39+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001545 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001545 --output ./derivatives bash './code/run.sh' '.' '001545' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001545/draft/dandiset.yaml?versionId=8TdJBgFxU7fBG5ko.TDKy8b.viwQdmR8'"...
+2026-12-19T13:01:39+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001545 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-10gqpu2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-10i8i3a_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-1cros5q_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-6eiwbp_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-7gfxig_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-lwat74_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-pa9cvu_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-ymi4to_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1br4lxb_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1driif_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1faoiyf_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1gufguw_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1hmhdkr_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1kgu2y0_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-wgl6h2_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-yx63ts_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL302/sub-NRG-LL302_ses-Recordings-from-animal-NRG-LL302-on-29-Aug-2022_obj-198ctul_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL302/sub-NRG-LL302_ses-Recordings-from-animal-NRG-LL302-on-29-Aug-2022_obj-1es43ln_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-16hprkb_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-19phpfu_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-2fbyvx_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-90chjw_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-12b7cix_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-143w7k7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-3m4o88_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-gnlzfy_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1ev17nk_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1ierk2e_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1k270ho_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1rj4a1v_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1w062om_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1at9bk5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1fk0bt_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1jbh8tc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1o5lma_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-4emujr_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-8w56iv_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-kn5xro_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV317/sub-NRG-VV317_ses-Recordings-from-animal-NRG-VV317-on-28-Sep-2022_obj-1oq942x_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV317/sub-NRG-VV317_ses-Recordings-from-animal-NRG-VV317-on-28-Sep-2022_obj-1r6d435_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV317/sub-NRG-VV317_ses-Recordings-from-animal-NRG-VV317-on-28-Sep-2022_obj-ho674s_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV318/sub-NRG-VV318_ses-Recordings-from-animal-NRG-VV318-on-29-Sep-2022_obj-1iked2a_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV318/sub-NRG-VV318_ses-Recordings-from-animal-NRG-VV318-on-29-Sep-2022_obj-1wi84al_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-169r4a6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-1j6emuq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-1t1a4n1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-jhf7eo_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001545/sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-uw3m7g_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 48)
+Registered 48 of 48 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001545 (--missing-file-content=stream, -J 8) ===
+2026-12-19 13:01:44,871 [    INFO] Validating 48 files
+2026-12-19 13:01:55,625 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:01:55,950 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:01:56,221 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:01:56,230 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:01:56,239 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:01:56,959 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:01:57,203 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:01:57,516 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:01:57,958 [    INFO] [1/48] sub-NRG-VV317/sub-NRG-VV317_ses-Recordings-from-animal-NRG-VV317-on-28-Sep-2022_obj-1r6d435_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:01:58,135 [    INFO] [2/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1driif_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:01:58,867 [    INFO] [3/48] sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-19phpfu_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:01:59,351 [    INFO] [4/48] sub-NRG-VV317/sub-NRG-VV317_ses-Recordings-from-animal-NRG-VV317-on-28-Sep-2022_obj-1oq942x_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:01:59,537 [    INFO] [5/48] sub-NRG-VV317/sub-NRG-VV317_ses-Recordings-from-animal-NRG-VV317-on-28-Sep-2022_obj-ho674s_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:00,314 [    INFO] [6/48] sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-90chjw_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:00,674 [    INFO] [7/48] sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-16hprkb_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:00,768 [    INFO] [8/48] sub-NRG-LL303/sub-NRG-LL303_ses-Recordings-from-animal-NRG-LL303-on-31-Aug-2022_obj-2fbyvx_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:04,522 [    INFO] [9/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1kgu2y0_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:05,874 [    INFO] [10/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-wgl6h2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:06,087 [    INFO] [11/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-yx63ts_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:06,115 [    INFO] [12/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1gufguw_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:06,314 [    INFO] [13/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1hmhdkr_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:07,326 [    INFO] [14/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1faoiyf_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:07,479 [    INFO] [15/48] sub-NRG-LL262/sub-NRG-LL262_ses-Recordings-from-animal-NRG-LL262-on-02-Jun-2022_obj-1br4lxb_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:07,863 [    INFO] [16/48] sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-jhf7eo_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:10,275 [    INFO] [17/48] sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-uw3m7g_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:12,104 [    INFO] [18/48] sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-169r4a6_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:12,258 [    INFO] [19/48] sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-1t1a4n1_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:12,443 [    INFO] [20/48] sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1w062om_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:12,621 [    INFO] [21/48] sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1ev17nk_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:12,693 [    INFO] [22/48] sub-NRG-VV326/sub-NRG-VV326_ses-Recordings-from-animal-NRG-VV326-on-17-Oct-2022_obj-1j6emuq_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:13,041 [    INFO] [23/48] sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1k270ho_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:14,101 [    INFO] [24/48] sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1rj4a1v_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:15,190 [    INFO] [25/48] sub-NRG-VV253/sub-NRG-VV253_ses-Recordings-from-animal-NRG-VV253-on-06-Jun-2022_obj-1ierk2e_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:18,364 [    INFO] [26/48] sub-NRG-LL302/sub-NRG-LL302_ses-Recordings-from-animal-NRG-LL302-on-29-Aug-2022_obj-198ctul_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:18,757 [    INFO] [27/48] sub-NRG-VV318/sub-NRG-VV318_ses-Recordings-from-animal-NRG-VV318-on-29-Sep-2022_obj-1wi84al_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:19,647 [    INFO] [28/48] sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1at9bk5_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:19,779 [    INFO] [29/48] sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-kn5xro_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:19,912 [    INFO] [30/48] sub-NRG-VV318/sub-NRG-VV318_ses-Recordings-from-animal-NRG-VV318-on-29-Sep-2022_obj-1iked2a_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:20,736 [    INFO] [31/48] sub-NRG-LL302/sub-NRG-LL302_ses-Recordings-from-animal-NRG-LL302-on-29-Aug-2022_obj-1es43ln_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:20,940 [    INFO] [32/48] sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1jbh8tc_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:21,083 [    INFO] [33/48] sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1o5lma_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:26,273 [    INFO] [34/48] sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-4emujr_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:26,781 [    INFO] [35/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-ymi4to_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:26,983 [    INFO] [36/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-10i8i3a_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:27,002 [    INFO] [37/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-lwat74_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:27,194 [    INFO] [38/48] sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-8w56iv_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:27,375 [    INFO] [39/48] sub-NRG-VV256/sub-NRG-VV256_ses-Recordings-from-animal-NRG-VV256-on-09-Jun-2022_obj-1fk0bt_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:27,546 [    INFO] [40/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-pa9cvu_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:28,971 [    INFO] [41/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-10gqpu2_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:32,252 [    INFO] [42/48] sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-gnlzfy_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:32,589 [    INFO] [43/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-6eiwbp_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:33,305 [    INFO] [44/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-7gfxig_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:34,277 [    INFO] [45/48] sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-3m4o88_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:35,242 [    INFO] [46/48] sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-143w7k7_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:35,348 [    INFO] [47/48] sub-NRG-LL261/sub-NRG-LL261_ses-Recordings-from-animal-NRG-LL261-on-07-Jun-2022_obj-1cros5q_icephys.nwb: 1 issue
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:523: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['file_create_date'] = list(map(_add_missing_timezone, file_create_date))
+2026-12-19 13:02:35,467 [    INFO] [48/48] sub-NRG-LL304/sub-NRG-LL304_ses-Recordings-from-animal-NRG-LL304-on-01-Sep-2022_obj-12b7cix_icephys.nwb: 1 issue
+2026-12-19 13:02:36,384 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 96
+By severity:
+  WARNING: 48
+  INFO: 48
+By validator:
+  dandi: 48
+  nwbinspector: 48
+By standard:
+  DANDI-LAYOUT: 48
+  N/A: 48
+2026-12-19 13:02:36,385 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-13.01.43Z-3993.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-19 13:02:36,939 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-13.02.36Z-16096.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001545/001545/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001545/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-19T13:02:37+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001545 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001545 --output ./derivatives bash './code/run.sh' '.' '001545' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001545/draft/dandiset.yaml?versionId=8TdJBgFxU7fBG5ko.TDKy8b.viwQdmR8'
+Log files location: ./logs/duct_
+Wall Clock Time: 58.633 sec
+Memory Peak Usage (RSS): 2.1 GB
+Memory Average Usage (RSS): 1.7 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 101.6 GB
+Memory Peak Percentage: 12.40%
+Memory Average Percentage: 9.60%
+CPU Peak Usage: 414.70%
+Average CPU Usage: 194.65%
+
